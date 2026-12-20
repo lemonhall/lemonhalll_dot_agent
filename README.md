@@ -138,3 +138,6 @@ npx skills add https://github.com/lemonhall/lemonhalll_dot_agent --skill watchdo
 
 本仓库包含来自不同来源的第三方 skills；它们可能各自携带 `LICENSE.txt` 或在上游仓库声明许可。使用与分发时请遵守对应条款。
 
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
